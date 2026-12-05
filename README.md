@@ -141,7 +141,7 @@ It provides an organised way to explore academic performance data and identify p
 
 ## 👩‍💻 Author
 
-**Aarohi**  
+**Pallavi**  
 BSc (Hons.) Computer Science with IBM  
 K.R. Mangalam University
 
